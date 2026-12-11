@@ -215,7 +215,9 @@ footer{margin-top:84px;border-top:1px solid var(--line);padding:26px 0;color:var
 <script>
 /* Edit these two lists to add your photos and vlog posts.
    Gallery: {src:"data or image URL", caption:"Place"}  Vlog: {title, date, text} */
-var GALLERY=[];
+var GALLERY=[
+ {src:"images/gallery/photo1.jpg", caption:"Country, City"}
+];
 var VLOGS=[];
 var gal=document.getElementById("gal");
 if(GALLERY.length){GALLERY.forEach(function(g){var f=document.createElement("figure");f.innerHTML='<img alt="" loading="lazy"><figcaption></figcaption>';f.querySelector("img").src=g.src;f.querySelector("img").alt=g.caption;f.querySelector("figcaption").textContent=g.caption;gal.appendChild(f)})}
