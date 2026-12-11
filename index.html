@@ -1,274 +1,233 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Professional Portfolio</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f5f7fa;
-            color: #333;
-        }
-        header {
-            background: #1e293b;
-            padding: 40px;
-            text-align: center;
-            color: white;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 40px;
-        }
-        header p {
-            margin-top: 8px;
-            font-size: 18px;
-            opacity: 0.8;
-        }
-        section {
-            padding: 40px 20px;
-            max-width: 900px;
-            margin: auto;
-        }
-        .section-title {
-            font-size: 28px;
-            margin-bottom: 20px;
-            color: #1e293b;
-        }
-        .skills-list span {
-            display: inline-block;
-            background: #1e293b;
-            color: white;
-            padding: 8px 14px;
-            margin: 5px;
-            border-radius: 6px;
-            font-size: 14px;
-        }
-        .project {
-            background: white;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background: #1e293b;
-            color: white;
-            margin-top: 20px;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mamun Ashraf Uddin | Data Analyst &amp; IT Professional</title>
+<meta name="claude:search" content="Black and gold portfolio website for a Bangladesh-based data analyst and IT infrastructure professional. Sections: home, data analyst projects with dashboard screenshots, current job, travel gallery, vlog, contact, and the Manrush Tech Solutions services. Resembles a personal résumé site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#111;--panel2:#1a1a1a;--ink:#fff;--muted:#b4b4b4;--gold:#d4af37;--gold-dim:#8f7524;--line:#2c2c2c;
+--head:"Bodoni Moda",Georgia,serif;--body:"Manrope","Segoe UI",system-ui,sans-serif;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--body)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.15}
+h2{font-size:clamp(1.8rem,4.5vw,2.6rem);margin-bottom:12px}
+h3{font-size:1.25rem;margin-bottom:6px}
+p{margin:0 0 14px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:84px 0 20px}
+.intro{color:var(--muted);max-width:60ch;margin-bottom:32px}
+.rule{width:64px;height:3px;background:var(--gold);margin:0 0 22px}
+/* nav */
+header.nav{position:fixed;top:0;left:0;right:0;z-index:20;background:#000;border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:var(--head);font-size:1.15rem;color:var(--ink);text-decoration:none;font-weight:700}
+.brand b{color:var(--gold)}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:8px 12px;color:var(--ink);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--gold)}
+#menu{display:none;background:none;border:1px solid var(--gold);color:var(--gold);padding:8px 14px;font:inherit;cursor:pointer}
+@media (max-width:860px){
+ #menu{display:block}
+ nav ul{display:none;position:absolute;top:calc(64px + env(safe-area-inset-top,0px));left:0;right:0;flex-direction:column;background:#000;border-bottom:1px solid var(--line);padding:8px 22px 16px}
+ nav ul.open{display:flex}
+}
+/* hero */
+.hero{padding-top:calc(120px + env(safe-area-inset-top,0px));padding-bottom:40px}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,8vw,5rem);letter-spacing:-.01em}
+.role{color:var(--gold);font-size:1.15rem;margin:14px 0 20px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:12px 22px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-weight:500}
+.btn.solid{background:var(--gold);color:#000}
+.btn:hover{background:#fff;border-color:#fff;color:#000}
+.mono{aspect-ratio:1;max-width:340px;width:100%;margin-left:auto;border:2px solid var(--gold);display:grid;place-items:center;font-family:var(--head);font-size:6rem;color:var(--gold);background:var(--panel);position:relative}
+.mono img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mono::after{z-index:1;pointer-events:none;content:"";position:absolute;inset:14px;border:1px solid var(--gold-dim)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px}
+.stats div{background:var(--panel);padding:18px 20px}
+.stats b{display:block;font-family:var(--head);font-size:1.6rem;color:var(--gold)}
+.stats span{color:var(--muted);font-size:.9rem}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.mono{margin:0;max-width:200px;font-size:4rem}}
+/* tags + cards */
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:14px 0 0}
+.tags li{border:1px solid var(--gold-dim);color:var(--ink);padding:4px 12px;font-size:.88rem}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.filters button{background:none;border:1px solid var(--line);color:var(--ink);padding:8px 18px;font:inherit;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#000}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column}
+.card .body{padding:20px;display:flex;flex-direction:column;flex:1}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-bottom:1px solid var(--line);background:var(--panel2)}
+.ph{aspect-ratio:16/9;display:grid;place-items:center;background:var(--panel2);border-bottom:1px solid var(--line);color:var(--gold);font-family:var(--head);font-size:1.4rem;text-align:center;padding:12px}
+.card p{color:var(--muted);font-size:.95rem}
+.kind{color:var(--gold);font-size:.85rem;margin-bottom:6px}
+.links{margin-top:auto;display:flex;gap:16px;flex-wrap:wrap;font-size:.92rem;padding-top:6px}
+.card.todo{border-style:dashed}
+.card[hidden]{display:none}
+/* job */
+.job{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);padding:28px}
+.job ul{margin:12px 0 0;padding-left:20px;color:var(--muted)}
+.job li{margin-bottom:6px}
+/* services */
+.svc h3{color:var(--ink)}
+.svc{padding:20px;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold)}
+.svc p{color:var(--muted);font-size:.95rem;margin:0}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.gal div{aspect-ratio:4/3;background:var(--panel);border:1px dashed var(--gold-dim);display:grid;place-items:center;color:var(--muted);text-align:center;padding:12px;font-size:.9rem}
+.gal figure{margin:0;position:relative}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.75);padding:8px 12px;font-size:.88rem}
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.contact div{background:var(--panel);border:1px solid var(--line);padding:20px}
+.contact span{display:block;color:var(--muted);font-size:.85rem;margin-bottom:4px}
+.contact a{color:var(--ink);word-break:break-word}
+.contact a:hover{color:var(--gold)}
+footer{margin-top:84px;border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.9rem;text-align:center}
+</style>
 </head>
 <body>
-    <header>
-        <img src="https://github.com/MamunAshraf.png" 
-     alt="GitHub Profile Photo"
-     style="width:150px; height:150px; border-radius:50%; border:3px solid #1e293b; margin-top:20px;">
-        
-        <h1>Mamun Ashraf Uddin</h1>
-        <p>Professional Portfolio | Data Analyst | Python Developer</p>
-    
+<header class="nav"><div class="wrap">
+ <a class="brand" href="#home">Mamun <b>Ashraf</b></a>
+ <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+ <nav aria-label="Main"><ul id="links">
+  <li><a href="#home">Home</a></li><li><a href="#analytics">Data Analyst</a></li><li><a href="#job">Current Job</a></li>
+  <li><a href="#gallery">Gallery</a></li><li><a href="#vlog">Vlog</a></li><li><a href="#business">Manrush Tech</a></li><li><a href="#contact">Contact</a></li>
+ </ul></nav>
+</div></header>
 
-    <!-- Social / GitHub Link (paste into header or contact area) -->
-<div style="margin-top:12px; display:flex; justify-content:center; gap:12px; align-items:center;">
-  <!-- GitHub -->
-  <a href="https://github.com/MamunAshraf" target="_blank" rel="noopener" 
-     style="display:inline-flex;align-items:center;padding:8px 12px;border-radius:8px;background:#0f172a;color:white;text-decoration:none;">
-    <!-- GitHub SVG icon -->
-    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="white" style="margin-right:8px;">
-      <path d="M12 .5C5.73.5.75 5.48.75 11.74c0 4.95 3.29 9.14 7.86 10.62.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.36-1.3-1.72-1.3-1.72-1.06-.73.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.39.97.11-.76.41-1.27.75-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.28 1.18-3.09-.12-.3-.51-1.52.11-3.18 0 0 .96-.31 3.15 1.18a10.9 10.9 0 012.87-.39c.97.01 1.95.13 2.87.39 2.18-1.49 3.14-1.18 3.14-1.18.62 1.66.23 2.88.11 3.18.74.81 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.68.42.37.79 1.1.79 2.22 0 1.6-.01 2.89-.01 3.28 0 .31.21.68.8.56 4.57-1.48 7.85-5.67 7.85-10.62C23.25 5.48 18.27.5 12 .5z"/>
-    </svg>
-    View my GitHub
-  </a>
-
-  <!-- Download CV (replace filename if different) -->
-  <a href="Mamun_Ashraf_CV.pdf" download
-     style="display:inline-flex;align-items:center;padding:8px 12px;border-radius:8px;background:#06b6d4;color:white;text-decoration:none;">
-    Download CV
-  </a>
+<main>
+<section id="home" class="hero"><div class="wrap">
+ <div>
+  <h1>Mamun Ashraf Uddin</h1>
+  <p class="role">Data Analyst · Python · SQL · Power BI</p>
+  <div class="rule"></div>
+  <p>I am an IT and data analytics professional who turns raw data into clear insight. By day I support enterprise network, voice, video and end-user systems at Citibank N.A. Alongside that I build dashboards with Excel, Power BI, Python and SQL, and I am looking for a data analyst role in a structured, process-driven organisation.</p>
+  <p>I also co-founded Manrush Tech Solutions, a Dhaka-based company offering websites, data and IT services.</p>
+  <div class="btns">
+   <a class="btn solid" href="#analytics">See my projects</a>
+   <a class="btn" href="https://mamunashraf.github.io/Mamun_Ashraf_CV.pdf">Download CV</a>
+   <a class="btn" href="https://github.com/MamunAshraf">GitHub</a>
+  </div>
+ </div>
+ <div class="mono" role="img" aria-label="Mamun Ashraf Uddin">MA<img src="images/dp.jpg" alt="Mamun Ashraf Uddin"></div>
 </div>
-
-    </header>
-
-    <section>
-        <h2 class="section-title">About Me</h2>
-        <p>Hello! I am a dedicated and passionate professional with experience in Python, data analysis, and business problem solving. I enjoy turning raw data into meaningful insights and building clean, efficient solutions.</p>
-        <h2>Professional Summary</h2>
-        <p>I am an IT and Data Analytics professional with hands-on experience in CTI End User Services, IT infrastructure support, and data analysis. 
-          Currently working at Citibank N.A., I support enterprise systems including network, voice, video conferencing, and end-user services while ensuring 
-           SLA compliance, operational stability, and effective vendor coordination.
-         </p>
-        <p>Alongside infrastructure support, I actively work with Python, Pandas, SQL, Advanced Excel, and Power BI to analyze data and build dashboards that 
-    support business decision-making. I am highly motivated to grow in data-driven and technology-focused roles within structured, process-oriented organizations.
-         </p>
-        
-    </section>
-
-    <section>
-        <h2 class="section-title">Skills</h2>
-        <div class="skills-list">
-            <span>🐍 Python</span>
-            <span>📊 Pandas</span>
-            <span>📘 Excel</span>
-            <span>🛢️ SQL</span>
-            <span>📈 Data Visualization</span>
-            <span>⚡ Power BI</span>
-            <span>🤖 ML Basics</span>
-        </div>
-    </section>
-
-    <section>
-        <h2 class="section-title">Excel Projects</h2>
-        <div class="project-card">
-        
-
-        <div class="project">
-            <h3>Sales and Profit Analysis Dashboard</h3>
-         
-                
-               <p> Analyzed a Sales & Profit dataset using Excel and built an interactive dashboard that transforms raw sales data into clear KPIs, charts, and trend analysis.
-             The dashboard helps management quickly understand:
-·      💰 How much the company is selling
-·      📈 How much profit it is generating
-·      🧭 Which products, regions, customers, and time periods are performing well—or need attention
-This project strengthened my ability to turn complex data into actionable business insights that support fast, data-driven decision-making.</p>
-            
-
-            <a href="https://github.com/MamunAshraf/Ostad-Sales-Profit-Dashboard" target="_blank">
-                Visit GitHub Code
-            </a>
-            |
-            <a href="https://mamunashraf.github.io/Ostad-Sales-Profit-Dashboard/" target="_blank">
-                See Dashboard
-            </a>
-            
-            <img src="ostad.png" alt="Ostad Sales Analysis Dashboard" width="800" height="350">
-        </div>
-    </div>
-
-
-
-
-
-
-
-
-        
-        <div class="project">
-            <h3>Interactive HR Dashboard</h3>
-            <p>Analyzed HR datadet usinng Excel and created a interactive dashboard providing actionable insights.</p>
-            <a href="https://github.com/MamunAshraf/Interactive-HR-Dashboard" target="_blank">Visit HR Dashboard!</a>
-
-            <img src="HR.png" alt="Ostad Sales Analysis Dashboard" width="800" height="350">
-        </div>
-        <div class="project">
-            <h3>Call Center Dashboard</h3>
-            <p>Analyzed Real World Fake calls dataset usinng Excel and created a interactive dashboard providing actionable insights.
-                The dashboard helps management monitor agent productivity, customer satisfaction, call volumes, and service efficiency to support data-driven decision-making.</p>
-            <a href="https://github.com/MamunAshraf/Call-Center-Dashboard-" target="_blank">Visit Call Center Dashboard!</a>
-
-            <img src="callcenter.png" alt="Ostad Sales Analysis Dashboard" width="800" height="350">
-        </div>
-        <div class="project">
-            <h3>Sales Performance Dashboard</h3>
-            <p>Analyzed sales dataset usinng Excel and created a interactive dashboard providing actionable insights.
-                The dashboard helps management monitor sales productivity based on region to support data-driven decision-making.</p>
-            <a href="https://github.com/MamunAshraf/Sales-Performance-Dashboard" target="_blank">Visit Sales Performance Dashboard!</a>
-
-            <img src="Performance_Dashboard.png" alt="Ostad Sales Analysis Dashboard" width="800" height="350">
-        </div>
-        
-        <div class="project">
-            <h3>Business Dashboard 01</h3>
-            <p>Business Dashboard 1 is an interactive analytics dashboard built using a real-world simulated dataset to provide a consolidated view of key business performance metrics.
-                The dashboard is designed to help stakeholders monitor trends, evaluate operational efficiency, and support data-driven decision-making
-                The project focuses on transforming raw business data into clear KPIs, visual insights, and actionable metrics, suitable for management and executive reporting..</p>        
-            <a href="https://github.com/MamunAshraf/Business-Dashboard-1" target="_blank">Visit Github Code</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mamunashraf.github.io/Business-Dashboard-1/" target="_blank">See Dashboard</a>
-
-            <img src="BD Map.png" alt="Ostad Sales Analysis Dashboard" width="800" height="350">
-        </div>
-
-        
-        <div class="project">
-            <h3>E-commerce Product Dashboard</h3>
-            <p>Analyzed e-commerce dataset at california usinng Excel and created a interactive dashboard providing actionable insights.
-                The dashboard helps to understad product selling at california region with rating and based on gender.</p>
-            <a href="https://github.com/MamunAshraf/E-commerce-Dashboard-Analysis" target="_blank">Visit E-commerce Product Dashboard</a>
-        </div>
-        
-        <div class="project">
-            <h3>Excel Automation Tool</h3>
-            <p>Created a Python-based automation script to clean and process Excel files, reducing manual workload significantly.</p>
-        </div>
-    </section>
-<section>
-    <h2 class="section-title">Power BI Projects</h2>
-
-    <!-- 🚑 Hospital ER -->
-    <div class="project">
-        <h3>🚑 Hospital Emergency Room Analysis</h3>
-        <p>Analyzed patient flow and emergency room performance using Power BI dashboards. 
-        Focused on wait time, satisfaction score, and patient referrals to identify operational bottlenecks.</p>
-        
-        <a href="https://github.com/MamunAshraf/Data-Analytics-Portfolio-Power-BI-Projects/tree/main/Hospital-Emergency-Room-Analysis" target="_blank">
-            🔗 View Project
-        </a>
-    </div>
-
-    <!-- ⚡ EV -->
-    <div class="project">
-        <h3>⚡ Electric Vehicles Analysis</h3>
-        <p>Analyzed 150K+ EV dataset to identify adoption trends, market share, and manufacturer performance using Power BI.</p>
-        
-        <a href="https://github.com/MamunAshraf/Data-Analytics-Portfolio-Power-BI-Projects/tree/main/Electric%20Vehicles-Analysis" target="_blank">
-            🔗 View Project
-        </a>
-    </div>
-
-    <!-- 🛒 Blinkit -->
-    <div class="project">
-        <h3>🛒 Blinkit Sales Analysis Dashboard</h3>
-        <p>Built a retail analytics dashboard to analyze sales, customer behavior, and outlet performance using interactive visuals.</p>
-        
-        <a href="https://github.com/MamunAshraf/Data-Analytics-Portfolio-Power-BI-Projects/tree/main/Blinkit_Sales_Analysis" target="_blank">
-            🔗 View Project
-        </a>
-    </div>
-
-    <!-- 👨‍💼 HR -->
-    <div class="project">
-        <h3>👨‍💼 Employee Attrition & Salary Analytics</h3>
-        <p>Analyzed employee attrition, salary trends, and workforce distribution to identify key factors influencing turnover.</p>
-        
-        <a href="https://github.com/MamunAshraf/Data-Analytics-Portfolio-Power-BI-Projects/tree/main/Employee_Attrition_Analysis" target="_blank">
-            🔗 View Project
-        </a>
-    </div>
-
-    <!-- 🚗 Road Accident -->
-    <div class="project">
-        <h3>🚗 Road Accidents Analysis Dashboard</h3>
-        <p>Explored accident patterns, casualty trends, and risk factors including road type, weather, and time conditions.</p>
-        
-        <a href="https://github.com/MamunAshraf/Data-Analytics-Portfolio-Power-BI-Projects/tree/main/Road_Accident_Analysis" target="_blank">
-            🔗 View Project
-        </a>
-    </div>
-
+<div class="wrap"><div class="stats">
+ <div><b>11</b><span>Dashboard and analytics projects</span></div>
+ <div><b>Citibank N.A.</b><span>Current employer</span></div>
+ <div><b>Dhaka</b><span>Bangladesh</span></div>
+</div></div>
 </section>
-    
 
-    <section>
-        <h2 class="section-title">Contact</h2>
-        <p>Email: mamun.ashraf2015@gmail.com</p>
-        <p>LinkedIn: linkedin.com/in/mamun-ashraf-84581a154/</p>
-        <p>GitHub: github.com/MamunAshraf</p>
-    </section>
+<section id="analytics"><div class="wrap">
+ <h2>Data Analyst Portfolio</h2><div class="rule"></div>
+ <p class="intro">Dashboards, queries and scripts that turn datasets into decisions. Choose a category to filter.</p>
+ <div class="filters" role="group" aria-label="Filter projects">
+  <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="excel">Excel dashboards</button><button aria-pressed="false" data-f="powerbi">Power BI</button><button aria-pressed="false" data-f="python">Python</button><button aria-pressed="false" data-f="mysql">MySQL</button>
+ </div>
+ <div class="grid">
+  <article class="card" data-k="excel"><img src="images/ostad.jpg" alt="Sales and profit dashboard screenshot" loading="lazy"><div class="body"><div class="kind">Excel dashboard</div><h3>Sales and Profit Analysis</h3><p>Turns raw sales data into KPIs, charts and trends so management can see what the company sells, how much profit it makes, and which products, regions, customers and periods perform well or need attention.</p><div class="links"><a href="https://mamunashraf.github.io/Ostad-Sales-Profit-Dashboard/">Live dashboard</a><a href="https://github.com/MamunAshraf/Ostad-Sales-Profit-Dashboard">Code</a></div></div></article>
+  <article class="card" data-k="excel"><img src="images/hr.jpg" alt="HR dashboard screenshot" loading="lazy"><div class="body"><div class="kind">Excel dashboard</div><h3>Interactive HR Dashboard</h3><p>An interactive Excel dashboard built on an HR dataset, giving actionable insight into the workforce.</p><div class="links"><a href="https://github.com/MamunAshraf/Interactive-HR-Dashboard">Project on GitHub</a></div></div></article>
+  <article class="card" data-k="excel"><img src="images/callcenter.jpg" alt="Call center dashboard screenshot" loading="lazy"><div class="body"><div class="kind">Excel dashboard</div><h3>Call Center Dashboard</h3><p>Built from a realistic call dataset. It helps management track agent productivity, customer satisfaction, call volumes and service efficiency.</p><div class="links"><a href="https://github.com/MamunAshraf/Call-Center-Dashboard-">Project on GitHub</a></div></div></article>
+  <article class="card" data-k="excel"><img src="images/perf.jpg" alt="Sales performance dashboard screenshot" loading="lazy"><div class="body"><div class="kind">Excel dashboard</div><h3>Sales Performance Dashboard</h3><p>Lets management monitor sales productivity by region and spot where performance is strong or slipping.</p><div class="links"><a href="https://github.com/MamunAshraf/Sales-Performance-Dashboard">Project on GitHub</a></div></div></article>
+  <article class="card" data-k="excel"><img src="images/bd.jpg" alt="Business dashboard map screenshot" loading="lazy"><div class="body"><div class="kind">Excel dashboard</div><h3>Business Dashboard 01</h3><p>A consolidated view of key business metrics from a simulated real-world dataset: trends, operational efficiency and KPIs suited to management and executive reporting.</p><div class="links"><a href="https://mamunashraf.github.io/Business-Dashboard-1/">Live dashboard</a><a href="https://github.com/MamunAshraf/Business-Dashboard-1">Code</a></div></div></article>
+  <article class="card" data-k="excel"><div class="ph">E-commerce</div><div class="body"><div class="kind">Excel dashboard</div><h3>E-commerce Product Dashboard</h3><p>Analyses product sales in the California region by rating and by gender.</p><div class="links"><a href="https://github.com/MamunAshraf/E-commerce-Dashboard-Analysis">Project on GitHub</a></div></div></article>
+  <article class="card" data-k="powerbi"><img src="images/hospital.jpg" alt="Hospital emergency room dashboard screenshot" loading="lazy"><div class="body"><div class="kind">Power BI</div><h3>Hospital Emergency Room Analysis</h3><p>Examines patient flow and emergency room performance, focusing on wait time, satisfaction score and referrals to find operational bottlenecks.</p><div class="links"><a href="https://github.com/MamunAshraf/Data-Analytics-Portfolio-Power-BI-Projects/tree/main/Hospital-Emergency-Room-Analysis">Project on GitHub</a></div></div></article>
+  <article class="card" data-k="powerbi"><img src="images/ev.jpg" alt="Electric vehicles dashboard screenshot" loading="lazy"><div class="body"><div class="kind">Power BI</div><h3>Electric Vehicles Analysis</h3><p>Analyses a dataset of more than 150,000 vehicles to show adoption trends, market share and manufacturer performance.</p><div class="links"><a href="https://github.com/MamunAshraf/Data-Analytics-Portfolio-Power-BI-Projects/tree/main/Electric%20Vehicles-Analysis">Project on GitHub</a></div></div></article>
+  <article class="card" data-k="powerbi"><img src="images/blinkit.jpg" alt="Blinkit sales dashboard screenshot" loading="lazy"><div class="body"><div class="kind">Power BI</div><h3>Blinkit Sales Dashboard</h3><p>A retail analytics dashboard covering sales, customer behaviour and outlet performance with interactive visuals.</p><div class="links"><a href="https://github.com/MamunAshraf/Data-Analytics-Portfolio-Power-BI-Projects/tree/main/Blinkit_Sales_Analysis">Project on GitHub</a></div></div></article>
+  <article class="card" data-k="powerbi"><img src="images/attrition.jpg" alt="Employee attrition dashboard screenshot" loading="lazy"><div class="body"><div class="kind">Power BI</div><h3>Employee Attrition and Salary Analytics</h3><p>Studies attrition, salary trends and workforce distribution to find the factors that drive turnover.</p><div class="links"><a href="https://github.com/MamunAshraf/Data-Analytics-Portfolio-Power-BI-Projects/tree/main/Employee_Attrition_Analysis">Project on GitHub</a></div></div></article>
+  <article class="card" data-k="powerbi"><img src="images/road.jpg" alt="Road accidents dashboard screenshot" loading="lazy"><div class="body"><div class="kind">Power BI</div><h3>Road Accidents Analysis</h3><p>Explores accident patterns, casualty trends and risk factors such as road type, weather and time of day.</p><div class="links"><a href="https://github.com/MamunAshraf/Data-Analytics-Portfolio-Power-BI-Projects/tree/main/Road_Accident_Analysis">Project on GitHub</a></div></div></article>
+  <article class="card" data-k="python"><div class="ph">Python</div><div class="body"><div class="kind">Python automation</div><h3>Excel Automation Tool</h3><p>A Python script that cleans and processes Excel files, cutting manual workload significantly.</p></div></article>
+  <article class="card todo" data-k="python"><div class="ph">Add Python project</div><div class="body"><div class="kind">Python</div><h3>Your next Python project</h3><p>Add a title, the question you answered, the libraries used (Pandas, NumPy, Matplotlib) and a screenshot or notebook link.</p></div></article>
+  <article class="card todo" data-k="mysql"><div class="ph">Add MySQL project</div><div class="body"><div class="kind">MySQL</div><h3>Your first MySQL project</h3><p>Add the database you designed or queried, the business question, key queries (joins, window functions) and a result screenshot.</p></div></article>
+ </div>
+ <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>SQL</li><li>MySQL</li><li>Advanced Excel</li><li>Power BI</li><li>Data visualisation</li><li>ML basics</li></ul>
+</div></section>
 
-    <footer>
-        © 2025 mamun ashraf — All Rights Reserved
-    </footer>
+<section id="job"><div class="wrap">
+ <h2>Current Job</h2><div class="rule"></div>
+ <div class="job">
+  <h3>IT Infrastructure Support, CTI End User Services</h3>
+  <p style="color:var(--gold)">Citibank N.A.</p>
+  <p>I support enterprise systems for a global bank, keeping them stable and within service-level targets.</p>
+  <ul>
+   <li>Network, voice and video conferencing support</li>
+   <li>End-user services for the office</li>
+   <li>SLA compliance and operational stability</li>
+   <li>Vendor coordination</li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+ <h2>Gallery</h2><div class="rule"></div>
+ <p class="intro">Moments from the places I have visited outside Bangladesh.</p>
+ <div class="gal" id="gal"></div>
+</div></section>
+
+<section id="vlog"><div class="wrap">
+ <h2>Vlog</h2><div class="rule"></div>
+ <p class="intro">Thoughts on data, technology, travel and growth.</p>
+ <div class="grid" id="vlogs"></div>
+</div></section>
+
+<section id="business"><div class="wrap">
+ <h2>Manrush Tech Solutions</h2><div class="rule"></div>
+ <p class="intro">My company, based in Dhaka, helps businesses in Bangladesh and abroad with websites, marketing, data and IT. <a href="https://manrushtech.com/">Visit manrushtech.com</a></p>
+ <div class="grid">
+  <div class="svc"><h3>Website Design and Development</h3><p>Fast, responsive business and corporate websites that are easy to manage.</p></div>
+  <div class="svc"><h3>WordPress Development</h3><p>Custom sites, theme customisation, plugin integration, speed optimisation and care plans.</p></div>
+  <div class="svc"><h3>E-commerce Development</h3><p>WooCommerce stores with clear product pages, smooth checkout and practical order management.</p></div>
+  <div class="svc"><h3>Digital Marketing</h3><p>Strategy, Meta Ads, Google Ads and social media management aimed at qualified leads.</p></div>
+  <div class="svc"><h3>SEO Services</h3><p>Technical, on-page, off-page and local SEO with clear audits and reporting.</p></div>
+  <div class="svc"><h3>Data Analysis and BI</h3><p>Excel, Power BI, Power Query, DAX and SQL dashboards with automated reporting.</p></div>
+  <div class="svc"><h3>Network Solutions</h3><p>LAN, Wi-Fi, router, switch and firewall setup, troubleshooting and maintenance.</p></div>
+  <div class="svc"><h3>Hardware and Corporate IT Support</h3><p>Hardware support, installation, troubleshooting and corporate IT maintenance.</p></div>
+  <div class="svc"><h3>AI and Workflow Automation</h3><p>n8n workflows, AI agents, lead and email automation and CRM integrations.</p></div>
+ </div>
+ <div class="btns"><a class="btn solid" href="https://manrushtech.com/contact-us/">Get a free consultation</a><a class="btn" href="https://wa.me/8801937075656">WhatsApp</a></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <h2>Contact</h2><div class="rule"></div>
+ <p class="intro">For analyst roles, collaboration or business enquiries, get in touch.</p>
+ <div class="contact">
+  <div><span>Email</span><a href="mailto:mamun.ashraf2015@gmail.com">mamun.ashraf2015@gmail.com</a></div>
+  <div><span>Business email</span><a href="mailto:mamun.ashraf@manrushtech.com">mamun.ashraf@manrushtech.com</a></div>
+  <div><span>Phone</span><a href="tel:01814327299">01814327299</a></div>
+  <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/mamun-ashraf-84581a154/">mamun-ashraf-84581a154</a></div>
+  <div><span>GitHub</span><a href="https://github.com/MamunAshraf">github.com/MamunAshraf</a></div>
+  <div><span>Company</span><a href="https://manrushtech.com/">manrushtech.com</a></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Mamun Ashraf Uddin. All rights reserved.</div></footer>
+
+<script>
+/* Edit these two lists to add your photos and vlog posts.
+   Gallery: {src:"data or image URL", caption:"Place"}  Vlog: {title, date, text} */
+var GALLERY=[];
+var VLOGS=[];
+var gal=document.getElementById("gal");
+if(GALLERY.length){GALLERY.forEach(function(g){var f=document.createElement("figure");f.innerHTML='<img alt="" loading="lazy"><figcaption></figcaption>';f.querySelector("img").src=g.src;f.querySelector("img").alt=g.caption;f.querySelector("figcaption").textContent=g.caption;gal.appendChild(f)})}
+else{["Country 1","Country 2","Country 3","Country 4","Country 5","Country 6"].forEach(function(n){var d=document.createElement("div");d.textContent="Add a photo from "+n.toLowerCase();gal.appendChild(d)})}
+var vl=document.getElementById("vlogs");
+if(VLOGS.length){VLOGS.forEach(function(v){var a=document.createElement("article");a.className="card";a.innerHTML='<div class="body"><div class="kind"></div><h3></h3><p></p></div>';a.querySelector(".kind").textContent=v.date;a.querySelector("h3").textContent=v.title;a.querySelector("p").textContent=v.text;vl.appendChild(a)})}
+else{["Why I am moving into data analytics","What infrastructure taught me about data","A trip I will never forget"].forEach(function(t){var a=document.createElement("article");a.className="card todo";a.innerHTML='<div class="body"><div class="kind">Add your first entry</div><h3></h3><p>Write your own thoughts here with a date and a short story.</p></div>';a.querySelector("h3").textContent=t;vl.appendChild(a)})}
+var m=document.getElementById("menu"),l=document.getElementById("links");
+m.addEventListener("click",function(){var o=l.classList.toggle("open");m.setAttribute("aria-expanded",o)});
+l.addEventListener("click",function(e){if(e.target.tagName==="A"){l.classList.remove("open");m.setAttribute("aria-expanded","false")}});
+var bs=document.querySelectorAll(".filters button"),cs=document.querySelectorAll("#analytics .card");
+bs.forEach(function(b){b.addEventListener("click",function(){bs.forEach(function(x){x.setAttribute("aria-pressed",x===b)});cs.forEach(function(c){c.hidden=b.dataset.f!=="all"&&c.dataset.k!==b.dataset.f})})});
+</script>
 </body>
 </html>
